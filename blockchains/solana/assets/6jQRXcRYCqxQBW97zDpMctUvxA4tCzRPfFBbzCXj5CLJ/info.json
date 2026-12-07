@@ -1,0 +1,21 @@
+{
+    "name": "Trendt",
+    "symbol": "TRNDT",
+    "type": "SPL",
+    "decimals": 6,
+    "description": "TRNDT is a community-driven token built for high-value real-world payments on Solana.",
+    "website": "https://spectruxm123-creator.github.io/trndt-website/",
+    "explorer": "https://solscan.io/token/6jQRXcRYCqxQBW97zDpMctUvxA4tCzRPfFBbzCXj5CLJ",
+    "status": "active",
+    "id": "6jQRXcRYCqxQBW97zDpMctUvxA4tCzRPfFBbzCXj5CLJ",
+    "links": [
+        {
+            "name": "twitter",
+            "url": "https://x.com/TRNDT_Of"
+        },
+        {
+            "name": "github",
+            "url": "https://github.com/spectruxm123-creator"
+        }
+    ]
+}
